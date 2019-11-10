@@ -16,6 +16,7 @@ how do you add tests to testng.xml (whole class, whole package or methods)
 5. Add reporting - surefire or allure
 preferably allure
 https://docs.qameta.io/allure/
+https://www.seleniumeasy.com/selenium-tutorials/allure-report-example-with-annotations
 
 6. Set up Jenkins and run tests from there
 
